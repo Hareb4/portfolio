@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+import { withCloudflare } from "@cloudflare/next-on-pages/with-cloudflare";
+
+const nextConfig = withCloudflare({
   reactStrictMode: true,
-};
+});
 
 export default nextConfig;
